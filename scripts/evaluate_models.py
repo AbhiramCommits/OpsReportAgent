@@ -24,6 +24,7 @@ from opsreportagent.scoring import GOLD_FIELDS, field_matches, load_gold
 
 SETS = {
     "synthetic": ("data/corpus", "data/gold/gold_labels.csv"),
+    "hard": ("data/hard/docs", "data/hard/gold_labels.csv"),
     "public": ("data/public/docs", "data/public/gold_labels.csv"),
 }
 RESULTS = Path("results")

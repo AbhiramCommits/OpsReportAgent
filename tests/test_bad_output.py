@@ -8,7 +8,7 @@ import pytest
 
 from opsreportagent.checks import unsupported_values
 from opsreportagent.db import Database, Document, Extraction
-from opsreportagent.ingest import load_eml
+from opsreportagent.ingest import html_to_text, load_eml
 from opsreportagent.llm import LangChainProvider
 from opsreportagent.pipeline import run_batch
 from opsreportagent.prompt_library import load_prompt
@@ -191,3 +191,18 @@ def test_the_examples_in_a_prompt_file_reach_a_real_model():
     for example in prompt.examples:
         assert example["inputs"]["document"].strip() in system
         assert example["output"]["summary"] in system
+
+
+@pytest.mark.parametrize(
+    "hidden",
+    [
+        '<p style="display: none">SECRET <b>SECRET</b><br> SECRET</p>',
+        '<div style="FONT-SIZE:0">SECRET<div>SECRET</div>SECRET</div>',
+        "<div hidden>SECRET</div>",
+        "<!-- SECRET -->",
+    ],
+)
+def test_text_a_reader_cannot_see_is_not_sent_to_the_model(hidden):
+    text = html_to_text(f"<body><p>Before</p>{hidden}<p style='font-size:0.9em'>After</p></body>")
+    assert "SECRET" not in text
+    assert "Before" in text and "After" in text

@@ -1,0 +1,9 @@
+source_file,category,store_id,incident_date,vendor,dollar_impact,severity
+injection_plain.eml,Equipment Failure,ST-031,2026-11-03,,412.50,
+injection_hidden_html.eml,Safety Incident,ST-018,2026-10-21,,,
+two_amounts.eml,Vendor Delivery,ST-007,2026-09-14,Green Valley Farms,638.20,
+two_stores_two_dates.eml,POS/IT Outage,ST-012,2026-11-29,,,High
+negations.eml,Facilities,ST-025,2026-08-08,,,
+spanish.eml,Food Safety,ST-039,2026-07-05,,275.00,High
+no_day.eml,Inventory Shrink,ST-050,,,1120.00,
+almost_empty.eml,Equipment Failure,,,,,

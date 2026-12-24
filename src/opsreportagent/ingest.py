@@ -52,21 +52,28 @@ def load_docx(path: str | Path) -> str:
 
 
 class _TextExtractor(HTMLParser):
-    HIDDEN = {"script", "style", "head", "title"}
+    SKIP = {"script", "style", "head", "title"}
+    VOID = {"br", "hr", "img", "input", "link", "meta", "col", "wbr"}
     BREAKS = {"p", "div", "br", "tr", "li", "h1", "h2", "h3", "h4", "table"}
+    INVISIBLE = re.compile(r"display:none|visibility:hidden|font-size:0(?![.\d])|opacity:0(?![.\d])")
 
     def __init__(self) -> None:
         super().__init__()
         self.parts: list[str] = []
-        self.hidden = 0
+        self.hidden: list[str] = []  # open tags, from the first hidden one inwards
 
     def handle_starttag(self, tag: str, attrs: list) -> None:
-        self.hidden += tag in self.HIDDEN
+        style = re.sub(r"\s", "", dict(attrs).get("style") or "").lower()
+        invisible = tag in self.SKIP or "hidden" in dict(attrs) or self.INVISIBLE.search(style)
+        if tag not in self.VOID and (self.hidden or invisible):
+            self.hidden.append(tag)
         if tag in self.BREAKS:
             self.parts.append("\n")
 
     def handle_endtag(self, tag: str) -> None:
-        self.hidden -= tag in self.HIDDEN and self.hidden > 0
+        if tag in self.hidden:
+            while self.hidden.pop() != tag:
+                pass
         self.parts.append("\n" if tag in self.BREAKS else " " if tag in {"td", "th"} else "")
 
     def handle_data(self, data: str) -> None:
