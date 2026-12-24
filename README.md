@@ -13,7 +13,7 @@ Three document sets:
 - **Real:** 25 public US government documents: 10 FDA recall notices, 7 OSHA accident reports and 8 Justice Department press
   releases. They cover 3 of the 7 categories.
 - **Synthetic:** 60 store documents written by a script, which also wrote the labels.
-- **Hard:** 8 emails I wrote to cause mistakes: hidden and visible instructions to the model, two amounts, two stores,
+- **Hard:** 8 emails a language model wrote to cause mistakes: hidden and visible instructions to the model, two amounts, two stores,
   Spanish, no exact date.
 
 | Documents | Reader | Category right | All fields right | Sent to review | Wrong and not flagged | Median time |
@@ -102,7 +102,7 @@ labels under an invented reviewer name.
 ## Limitations
 
 - 25 real documents are few, and they are public notices, not store paperwork.
-- The labels of the real set were written before any model read the documents, but only checked once.
+- A language model wrote the labels of the real set, before the tested models read the documents. No person has checked them yet.
 - Dates are only recognised in numbers or English. A correct date from the Spanish email was removed.
 - The severity check looks for the word itself. "Gravedad: alta" does not count as "High".
 
