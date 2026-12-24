@@ -28,6 +28,7 @@ SETS = {
     "public": ("data/public/docs", "data/public/gold_labels.csv"),
 }
 RESULTS = Path("results")
+REMOVED = rf"\b({'|'.join(GOLD_FIELDS)}) (.+?) is not in the document"
 
 
 def run(args: argparse.Namespace) -> None:
@@ -93,7 +94,7 @@ def removed_values(rows: list[dict]) -> dict:
     """What the not-in-the-document check removed, and whether the label agrees that it was wrong."""
     wrong = correct = 0
     for row in rows:
-        for field, value in re.findall(r"(\w+) (.+?) is not in the document", row["review_reason"] or ""):
+        for field, value in re.findall(REMOVED, row["review_reason"] or ""):
             if field_matches(field, value.strip("'\""), row["gold"][field]):
                 correct += 1
             else:
