@@ -495,7 +495,7 @@ def get_llm(settings: Settings) -> StubLLM | LangChainProvider:
         from langchain_anthropic import ChatAnthropic
 
         model = ChatAnthropic(
-            model=settings.model_name or "claude-3-5-sonnet-latest",
+            model=settings.model_name or "claude-sonnet-5-6",
             api_key=settings.anthropic_api_key,
         )
         return LangChainProvider(model, "anthropic")
