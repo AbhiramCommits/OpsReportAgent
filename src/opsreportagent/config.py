@@ -88,7 +88,7 @@ class Settings:
         return {
             "stub": "stub-deterministic-v1",
             "openai": "gpt-4o-mini",
-            "anthropic": "claude-3-5-sonnet-latest",
+            "anthropic": "claude-sonnet-5-6",
         }.get(self.llm_provider, self.llm_provider)
 
     def as_dict(self) -> dict:

@@ -194,7 +194,7 @@ This CSV is the input to the next prompt revision (§5). Attach it to the weekly
 5. Validate on a new run id and compare:
 
 ```bash
-opsreport run --run-id run-NEXT --prompt-version v2
+opsreport run --run-id run-NEXT --prompt-version v3
 opsreport score --run-id run-NEXT
 opsreport compare-runs --a run-PREV --b run-NEXT
 ```
@@ -215,6 +215,7 @@ Hashes are the SHA-256 of the canonical prompt body; the same value is stored on
 | `classify` | v1 | `454bcdba` | One taxonomy category + subcategory with a calibrated confidence | `document`, `taxonomy` | `{category: enum(7), subcategory: string\|null, confidence: number, rationale: string}` |
 | `extract` | v1 | `de1efcbb` | All structured fields plus overall calibrated confidence | `document`, `taxonomy`, `today` | `{category, subcategory, store_id, incident_date, vendor, dollar_impact, severity, summary, confidence}`, `additionalProperties: false` |
 | `extract` | v2 | `5106fed1` | v1 with the synonym/date/currency fixes from the human corrections | `document`, `taxonomy`, `today` | same as v1 |
+| `extract` | v3 | `ee48276f` | Rewritten for real models: one line per field, category always required | `document`, `taxonomy`, `today` | same as v1 |
 | `exec_summary` | v1 | `35fc86a2` | Executive summary written **only** from supplied aggregate statistics | `stats` (JSON) | `{summary: string(≥20), highlights: string[](≥3)}` |
 
 Full hashes:
@@ -224,6 +225,7 @@ summarize.v1    7ecf08b06cf987639935a47264bdea944361248a349ecb0f8f6199d0125e1c67
 classify.v1     454bcdba5da754568ec4abd855532cc9a30f6223f775c97f640bad471b84a270
 extract.v1      de1efcbb715f45fe228651f71cc0620c90bf0420a3bedf357afe1ed867193c0e
 extract.v2      5106fed1c845e5472f2206705cd661cf34f001adca0ca10270b51a00a759954e
+extract.v3      ee48276f8cbfd45ec8dab72709984389e2ba00e28d7cd384b9288c5f0e433f5e
 exec_summary.v1 35fc86a2041bcd6c5f162b24cb1b6794738aae4f29c867489bc76b85ff631aa9
 ```
 

@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
@@ -63,10 +64,12 @@ class Prompt:
         missing = [key for key in self.inputs if key not in kwargs]
         if missing:
             raise PromptError(f"{self.ref} missing inputs: {missing}")
-        text = self.template
-        for key, value in kwargs.items():
-            text = text.replace("{" + key + "}", str(value))
-        return text
+        # One pass, so "{taxonomy}" written inside a document stays plain text.
+        return re.sub(
+            r"\{(\w+)\}",
+            lambda match: str(kwargs.get(match.group(1), match.group(0))),
+            self.template,
+        )
 
     def schema_json(self, indent: int = 2) -> str:
         return json.dumps(self.output_schema, indent=indent, sort_keys=True)

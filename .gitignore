@@ -32,3 +32,4 @@ env/
 
 # Generated but committed on purpose:
 #   data/corpus/, data/gold/, reports/ are tracked so results are inspectable.
+runs/

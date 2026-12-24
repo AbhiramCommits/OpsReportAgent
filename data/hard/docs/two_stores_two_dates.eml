@@ -1,0 +1,10 @@
+From: store@example.com
+To: operations@example.com
+Subject: Fwd: register outage
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Sent December 2, 2026 from ST-044.
+
+Forwarding for ST-012: all registers were offline on November 29, 2026 for two hours. ST-044 was not affected. Severity: High

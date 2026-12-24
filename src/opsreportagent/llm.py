@@ -17,6 +17,8 @@ from __future__ import annotations
 
 import json
 import re
+import time
+from collections.abc import Callable
 from dataclasses import dataclass, field
 from typing import Any
 
@@ -430,6 +432,7 @@ class LangChainProvider:
     def __init__(self, model: BaseChatModel, provider: str):
         self.model = model
         self.provider = provider
+        self.calls: list[dict] = []
 
     def messages_for(self, prompt: Prompt, inputs: dict, repair: str | None = None) -> list:
         system = (
@@ -437,6 +440,11 @@ class LangChainProvider:
             "Respond with a single JSON object that validates against this JSON Schema:\n"
             f"{prompt.schema_json()}"
         )
+        for example in prompt.examples:
+            system += (
+                f"\n\nExample document:\n{example['inputs']['document'].strip()}\n"
+                f"Example output:\n{json.dumps(example['output'], ensure_ascii=False)}"
+            )
         if repair:
             system += f"\n\nYour previous response was rejected: {repair}\nReturn corrected JSON only."
         return [
@@ -445,7 +453,18 @@ class LangChainProvider:
         ]
 
     def invoke_raw(self, prompt: Prompt, inputs: dict, repair: str | None = None) -> str:
+        started = time.perf_counter()
         response = self.model.invoke(self.messages_for(prompt, inputs, repair))
+        usage = getattr(response, "usage_metadata", None) or {}
+        self.calls.append(
+            {
+                "prompt": prompt.ref,
+                "repair": repair is not None,
+                "seconds": round(time.perf_counter() - started, 3),
+                "input_tokens": usage.get("input_tokens", 0),
+                "output_tokens": usage.get("output_tokens", 0),
+            }
+        )
         content = response.content
         if isinstance(content, list):  # some providers return content blocks
             content = "".join(
@@ -466,13 +485,17 @@ def get_llm(settings: Settings) -> StubLLM | LangChainProvider:
     if settings.llm_provider == "openai":
         from langchain_openai import ChatOpenAI
 
-        model = ChatOpenAI(model=settings.model_name or "gpt-4o-mini", api_key=settings.openai_api_key)
+        model = ChatOpenAI(
+            model=settings.model_name or "gpt-4o-mini",
+            api_key=settings.openai_api_key,
+            temperature=0,
+        )
         return LangChainProvider(model, "openai")
     if settings.llm_provider == "anthropic":
         from langchain_anthropic import ChatAnthropic
 
         model = ChatAnthropic(
-            model=settings.model_name or "claude-3-5-sonnet-latest",
+            model=settings.model_name or "claude-sonnet-5-6",
             api_key=settings.anthropic_api_key,
         )
         return LangChainProvider(model, "anthropic")
@@ -506,6 +529,10 @@ def validate_payload(schema: dict, payload: Any) -> list[str]:
     ]
 
 
+def _reject_constant(name: str) -> None:
+    raise ValueError(f"{name} is not valid JSON")
+
+
 def extract_json(text: str) -> Any:
     """Best-effort JSON extraction from an LLM response."""
     stripped = text.strip()
@@ -513,11 +540,11 @@ def extract_json(text: str) -> Any:
         stripped = re.sub(r"^```[a-zA-Z]*\n?", "", stripped)
         stripped = re.sub(r"\n?```$", "", stripped).strip()
     try:
-        return json.loads(stripped)
+        return json.loads(stripped, parse_constant=_reject_constant)
     except json.JSONDecodeError:
         match = re.search(r"\{.*\}", stripped, re.DOTALL)
         if match:
-            return json.loads(match.group(0))
+            return json.loads(match.group(0), parse_constant=_reject_constant)
         raise
 
 
@@ -526,8 +553,9 @@ def structured_complete(
     prompt: Prompt,
     inputs: dict,
     hints: dict | None = None,
+    check: Callable[[dict], list[str]] | None = None,
 ) -> Completion:
-    """Call a provider and validate its JSON against the prompt's schema.
+    """Call a provider and validate its JSON against the prompt's schema and ``check``.
 
     Retries exactly once with a repair instruction on validation failure.
     """
@@ -552,6 +580,8 @@ def structured_complete(
             continue
 
         errors = validate_payload(prompt.output_schema, candidate)
+        if not errors and check:
+            errors = check(candidate)
         if not errors:
             return Completion(candidate, raw, [], attempts, repair_message is not None)
 

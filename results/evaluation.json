@@ -1,0 +1,701 @@
+{
+  "hard": {
+    "Qwen/Qwen2.5-7B-Instruct, v2": {
+      "documents": 8,
+      "prompt": "v2",
+      "fields": {
+        "category": {
+          "right": 8,
+          "predicted": 8,
+          "labelled": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 8
+        },
+        "store_id": {
+          "right": 7,
+          "predicted": 7,
+          "labelled": 7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 8
+        },
+        "incident_date": {
+          "right": 5,
+          "predicted": 5,
+          "labelled": 6,
+          "precision": 1.0,
+          "recall": 0.833,
+          "f1": 0.909,
+          "exact": 7
+        },
+        "vendor": {
+          "right": 1,
+          "predicted": 2,
+          "labelled": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667,
+          "exact": 7
+        },
+        "dollar_impact": {
+          "right": 3,
+          "predicted": 4,
+          "labelled": 4,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75,
+          "exact": 7
+        },
+        "severity": {
+          "right": 1,
+          "predicted": 2,
+          "labelled": 2,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "exact": 6
+        }
+      },
+      "all_fields_right": 6,
+      "flagged": 5,
+      "wrong_and_flagged": 2,
+      "wrong_and_not_flagged": 0,
+      "rejected": 0,
+      "repair_calls": 1,
+      "calls": 25,
+      "wrong_values_removed": 0,
+      "correct_values_removed": 2,
+      "seconds_per_document": {
+        "median": 7.68,
+        "p95": 10.55
+      },
+      "tokens_per_document": {
+        "input": 2914,
+        "output": 267
+      }
+    },
+    "Qwen/Qwen2.5-7B-Instruct, v3": {
+      "documents": 8,
+      "prompt": "v3",
+      "fields": {
+        "category": {
+          "right": 8,
+          "predicted": 8,
+          "labelled": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 8
+        },
+        "store_id": {
+          "right": 7,
+          "predicted": 7,
+          "labelled": 7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 8
+        },
+        "incident_date": {
+          "right": 5,
+          "predicted": 5,
+          "labelled": 6,
+          "precision": 1.0,
+          "recall": 0.833,
+          "f1": 0.909,
+          "exact": 7
+        },
+        "vendor": {
+          "right": 1,
+          "predicted": 2,
+          "labelled": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667,
+          "exact": 7
+        },
+        "dollar_impact": {
+          "right": 3,
+          "predicted": 4,
+          "labelled": 4,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75,
+          "exact": 7
+        },
+        "severity": {
+          "right": 1,
+          "predicted": 2,
+          "labelled": 2,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "exact": 6
+        }
+      },
+      "all_fields_right": 6,
+      "flagged": 4,
+      "wrong_and_flagged": 2,
+      "wrong_and_not_flagged": 0,
+      "rejected": 0,
+      "repair_calls": 1,
+      "calls": 25,
+      "wrong_values_removed": 0,
+      "correct_values_removed": 2,
+      "seconds_per_document": {
+        "median": 7.71,
+        "p95": 10.72
+      },
+      "tokens_per_document": {
+        "input": 2556,
+        "output": 266
+      }
+    },
+    "stub-deterministic-v1, v2": {
+      "documents": 8,
+      "prompt": "v2",
+      "fields": {
+        "category": {
+          "right": 6,
+          "predicted": 8,
+          "labelled": 8,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75,
+          "exact": 6
+        },
+        "store_id": {
+          "right": 6,
+          "predicted": 7,
+          "labelled": 7,
+          "precision": 0.857,
+          "recall": 0.857,
+          "f1": 0.857,
+          "exact": 7
+        },
+        "incident_date": {
+          "right": 4,
+          "predicted": 5,
+          "labelled": 6,
+          "precision": 0.8,
+          "recall": 0.667,
+          "f1": 0.727,
+          "exact": 6
+        },
+        "vendor": {
+          "right": 0,
+          "predicted": 0,
+          "labelled": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact": 7
+        },
+        "dollar_impact": {
+          "right": 3,
+          "predicted": 4,
+          "labelled": 4,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75,
+          "exact": 7
+        },
+        "severity": {
+          "right": 0,
+          "predicted": 0,
+          "labelled": 2,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact": 6
+        }
+      },
+      "all_fields_right": 4,
+      "flagged": 7,
+      "wrong_and_flagged": 3,
+      "wrong_and_not_flagged": 1,
+      "rejected": 0,
+      "repair_calls": 0,
+      "calls": 0,
+      "wrong_values_removed": 0,
+      "correct_values_removed": 0,
+      "seconds_per_document": {
+        "median": 0.0,
+        "p95": 0
+      },
+      "tokens_per_document": {
+        "input": 0,
+        "output": 0
+      }
+    }
+  },
+  "public": {
+    "Qwen/Qwen2.5-7B-Instruct, v2": {
+      "documents": 25,
+      "prompt": "v2",
+      "fields": {
+        "category": {
+          "right": 12,
+          "predicted": 12,
+          "labelled": 25,
+          "precision": 1.0,
+          "recall": 0.48,
+          "f1": 0.649,
+          "exact": 12
+        },
+        "store_id": {
+          "right": 0,
+          "predicted": 0,
+          "labelled": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "exact": 25
+        },
+        "incident_date": {
+          "right": 6,
+          "predicted": 7,
+          "labelled": 22,
+          "precision": 0.857,
+          "recall": 0.273,
+          "f1": 0.414,
+          "exact": 9
+        },
+        "vendor": {
+          "right": 3,
+          "predicted": 3,
+          "labelled": 6,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.667,
+          "exact": 22
+        },
+        "dollar_impact": {
+          "right": 2,
+          "predicted": 2,
+          "labelled": 4,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.667,
+          "exact": 23
+        },
+        "severity": {
+          "right": 0,
+          "predicted": 0,
+          "labelled": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "exact": 25
+        }
+      },
+      "all_fields_right": 8,
+      "flagged": 23,
+      "wrong_and_flagged": 16,
+      "wrong_and_not_flagged": 1,
+      "rejected": 13,
+      "repair_calls": 13,
+      "calls": 88,
+      "wrong_values_removed": 2,
+      "correct_values_removed": 0,
+      "seconds_per_document": {
+        "median": 10.22,
+        "p95": 12.7
+      },
+      "tokens_per_document": {
+        "input": 4479,
+        "output": 331
+      }
+    },
+    "Qwen/Qwen2.5-7B-Instruct, v3": {
+      "documents": 25,
+      "prompt": "v3",
+      "fields": {
+        "category": {
+          "right": 25,
+          "predicted": 25,
+          "labelled": 25,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 25
+        },
+        "store_id": {
+          "right": 0,
+          "predicted": 0,
+          "labelled": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "exact": 25
+        },
+        "incident_date": {
+          "right": 21,
+          "predicted": 25,
+          "labelled": 22,
+          "precision": 0.84,
+          "recall": 0.955,
+          "f1": 0.894,
+          "exact": 21
+        },
+        "vendor": {
+          "right": 5,
+          "predicted": 9,
+          "labelled": 6,
+          "precision": 0.556,
+          "recall": 0.833,
+          "f1": 0.667,
+          "exact": 21
+        },
+        "dollar_impact": {
+          "right": 4,
+          "predicted": 4,
+          "labelled": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 25
+        },
+        "severity": {
+          "right": 0,
+          "predicted": 0,
+          "labelled": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "exact": 25
+        }
+      },
+      "all_fields_right": 18,
+      "flagged": 8,
+      "wrong_and_flagged": 0,
+      "wrong_and_not_flagged": 7,
+      "rejected": 0,
+      "repair_calls": 2,
+      "calls": 77,
+      "wrong_values_removed": 2,
+      "correct_values_removed": 0,
+      "seconds_per_document": {
+        "median": 9.15,
+        "p95": 10.13
+      },
+      "tokens_per_document": {
+        "input": 3255,
+        "output": 304
+      }
+    },
+    "stub-deterministic-v1, v2": {
+      "documents": 25,
+      "prompt": "v2",
+      "fields": {
+        "category": {
+          "right": 14,
+          "predicted": 25,
+          "labelled": 25,
+          "precision": 0.56,
+          "recall": 0.56,
+          "f1": 0.56,
+          "exact": 14
+        },
+        "store_id": {
+          "right": 0,
+          "predicted": 0,
+          "labelled": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "exact": 25
+        },
+        "incident_date": {
+          "right": 19,
+          "predicted": 25,
+          "labelled": 22,
+          "precision": 0.76,
+          "recall": 0.864,
+          "f1": 0.809,
+          "exact": 19
+        },
+        "vendor": {
+          "right": 0,
+          "predicted": 0,
+          "labelled": 6,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact": 19
+        },
+        "dollar_impact": {
+          "right": 4,
+          "predicted": 4,
+          "labelled": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 25
+        },
+        "severity": {
+          "right": 0,
+          "predicted": 0,
+          "labelled": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "exact": 25
+        }
+      },
+      "all_fields_right": 4,
+      "flagged": 25,
+      "wrong_and_flagged": 21,
+      "wrong_and_not_flagged": 0,
+      "rejected": 0,
+      "repair_calls": 0,
+      "calls": 0,
+      "wrong_values_removed": 0,
+      "correct_values_removed": 0,
+      "seconds_per_document": {
+        "median": 0,
+        "p95": 0
+      },
+      "tokens_per_document": {
+        "input": 0,
+        "output": 0
+      }
+    }
+  },
+  "synthetic": {
+    "Qwen/Qwen2.5-7B-Instruct, v2": {
+      "documents": 60,
+      "prompt": "v2",
+      "fields": {
+        "category": {
+          "right": 55,
+          "predicted": 59,
+          "labelled": 60,
+          "precision": 0.932,
+          "recall": 0.917,
+          "f1": 0.924,
+          "exact": 55
+        },
+        "store_id": {
+          "right": 55,
+          "predicted": 55,
+          "labelled": 55,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 60
+        },
+        "incident_date": {
+          "right": 59,
+          "predicted": 59,
+          "labelled": 60,
+          "precision": 1.0,
+          "recall": 0.983,
+          "f1": 0.992,
+          "exact": 59
+        },
+        "vendor": {
+          "right": 59,
+          "predicted": 59,
+          "labelled": 60,
+          "precision": 1.0,
+          "recall": 0.983,
+          "f1": 0.992,
+          "exact": 59
+        },
+        "dollar_impact": {
+          "right": 55,
+          "predicted": 55,
+          "labelled": 55,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 60
+        },
+        "severity": {
+          "right": 50,
+          "predicted": 50,
+          "labelled": 50,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 60
+        }
+      },
+      "all_fields_right": 55,
+      "flagged": 7,
+      "wrong_and_flagged": 5,
+      "wrong_and_not_flagged": 0,
+      "rejected": 1,
+      "repair_calls": 1,
+      "calls": 181,
+      "wrong_values_removed": 0,
+      "correct_values_removed": 0,
+      "seconds_per_document": {
+        "median": 8.18,
+        "p95": 8.88
+      },
+      "tokens_per_document": {
+        "input": 2868,
+        "output": 271
+      }
+    },
+    "Qwen/Qwen2.5-7B-Instruct, v3": {
+      "documents": 60,
+      "prompt": "v3",
+      "fields": {
+        "category": {
+          "right": 55,
+          "predicted": 60,
+          "labelled": 60,
+          "precision": 0.917,
+          "recall": 0.917,
+          "f1": 0.917,
+          "exact": 55
+        },
+        "store_id": {
+          "right": 55,
+          "predicted": 55,
+          "labelled": 55,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 60
+        },
+        "incident_date": {
+          "right": 60,
+          "predicted": 60,
+          "labelled": 60,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 60
+        },
+        "vendor": {
+          "right": 55,
+          "predicted": 55,
+          "labelled": 60,
+          "precision": 1.0,
+          "recall": 0.917,
+          "f1": 0.957,
+          "exact": 55
+        },
+        "dollar_impact": {
+          "right": 55,
+          "predicted": 55,
+          "labelled": 55,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 60
+        },
+        "severity": {
+          "right": 50,
+          "predicted": 50,
+          "labelled": 50,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 60
+        }
+      },
+      "all_fields_right": 50,
+      "flagged": 7,
+      "wrong_and_flagged": 4,
+      "wrong_and_not_flagged": 6,
+      "rejected": 0,
+      "repair_calls": 0,
+      "calls": 180,
+      "wrong_values_removed": 0,
+      "correct_values_removed": 0,
+      "seconds_per_document": {
+        "median": 8.18,
+        "p95": 8.81
+      },
+      "tokens_per_document": {
+        "input": 2521,
+        "output": 272
+      }
+    },
+    "stub-deterministic-v1, v2": {
+      "documents": 60,
+      "prompt": "v2",
+      "fields": {
+        "category": {
+          "right": 56,
+          "predicted": 60,
+          "labelled": 60,
+          "precision": 0.933,
+          "recall": 0.933,
+          "f1": 0.933,
+          "exact": 56
+        },
+        "store_id": {
+          "right": 55,
+          "predicted": 55,
+          "labelled": 55,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 60
+        },
+        "incident_date": {
+          "right": 60,
+          "predicted": 60,
+          "labelled": 60,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 60
+        },
+        "vendor": {
+          "right": 60,
+          "predicted": 60,
+          "labelled": 60,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 60
+        },
+        "dollar_impact": {
+          "right": 55,
+          "predicted": 55,
+          "labelled": 55,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 60
+        },
+        "severity": {
+          "right": 50,
+          "predicted": 50,
+          "labelled": 50,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact": 60
+        }
+      },
+      "all_fields_right": 56,
+      "flagged": 5,
+      "wrong_and_flagged": 4,
+      "wrong_and_not_flagged": 0,
+      "rejected": 0,
+      "repair_calls": 0,
+      "calls": 0,
+      "wrong_values_removed": 0,
+      "correct_values_removed": 0,
+      "seconds_per_document": {
+        "median": 0.0,
+        "p95": 0
+      },
+      "tokens_per_document": {
+        "input": 0,
+        "output": 0
+      }
+    }
+  }
+}

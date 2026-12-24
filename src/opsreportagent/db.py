@@ -20,6 +20,7 @@ from sqlalchemy import (
     Text,
     create_engine,
     inspect,
+    text,
 )
 from sqlalchemy.orm import (
     DeclarativeBase,
@@ -77,6 +78,7 @@ class Extraction(Base):
     summary: Mapped[str | None] = mapped_column(Text)
     confidence: Mapped[float] = mapped_column(Float, nullable=False, default=0.0)
     needs_review: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    review_reason: Mapped[str | None] = mapped_column(Text)
     prompt_version: Mapped[str] = mapped_column(String(16), nullable=False, default="v1")
     prompt_hash: Mapped[str | None] = mapped_column(String(64))
     model: Mapped[str] = mapped_column(String(64), nullable=False, default="stub")
@@ -169,6 +171,10 @@ class Database:
 
     def create_all(self) -> None:
         Base.metadata.create_all(self.engine)
+        # Databases made before review_reason existed.
+        if "review_reason" not in {c["name"] for c in inspect(self.engine).get_columns("extractions")}:
+            with self.engine.begin() as connection:
+                connection.execute(text("ALTER TABLE extractions ADD COLUMN review_reason TEXT"))
 
     def drop_all(self) -> None:
         Base.metadata.drop_all(self.engine)

@@ -13,6 +13,7 @@ summarize.v1    7ecf08b06cf987639935a47264bdea944361248a349ecb0f8f6199d0125e1c67
 classify.v1     454bcdba5da754568ec4abd855532cc9a30f6223f775c97f640bad471b84a270
 extract.v1      de1efcbb715f45fe228651f71cc0620c90bf0420a3bedf357afe1ed867193c0e
 extract.v2      5106fed1c845e5472f2206705cd661cf34f001adca0ca10270b51a00a759954e
+extract.v3      ee48276f8cbfd45ec8dab72709984389e2ba00e28d7cd384b9288c5f0e433f5e
 exec_summary.v1 35fc86a2041bcd6c5f162b24cb1b6794738aae4f29c867489bc76b85ff631aa9
 ```
 
@@ -393,7 +394,26 @@ Review queue: 10 documents → 5 documents.
 
 ---
 
-## 5. `exec_summary.v1` — `35fc86a2`
+## 5. `extract.v3` — `ee48276f`
+
+**Purpose:** the version to use with a real model. v1 and v2 were written against the keyword stub, which does not read prompts.
+The full text is in [`extract.v3.yaml`](../src/opsreportagent/prompts/extract.v3.yaml).
+
+With v2, Qwen2.5 7B left the category empty on many real documents. v3 describes each field once, says that a category is required, and
+names the cases that went wrong: a court or publication date is not the date of the event, and the store itself is not a vendor.
+
+| All fields right | v2 | v3 |
+| --- | ---: | ---: |
+| Real documents (25) | 8 | 18 |
+| Synthetic documents (60) | 55 | 50 |
+| Hard emails (8) | 6 | 6 |
+
+The accuracy tables for v1 and v2 above come from the stub. They show that the comparison tool works, not how a model reacts to the
+prompts.
+
+---
+
+## 6. `exec_summary.v1` — `35fc86a2`
 
 **Purpose:** write the executive summary of the weekly rollup **strictly from pre-aggregated
 statistics**, so the narrative can never disagree with the charts.
