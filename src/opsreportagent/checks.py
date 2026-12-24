@@ -32,6 +32,7 @@ def unsupported_values(payload: dict, document: str) -> dict[str, str]:
     supported = {
         "store_id": lambda value: value.casefold() in document.casefold(),
         "vendor": lambda value: _words(value) in _words(document),
+        "severity": lambda value: _words(value) in _words(document),
         "incident_date": lambda value: _mentions_date(date.fromisoformat(value), document),
         "dollar_impact": lambda value: any(abs(value - amount) <= 1 for amount in _amounts(document)),
     }

@@ -106,6 +106,7 @@ def test_one_bad_reply_is_recovered(database, settings, first):
         ("vendor", "Polar"[::-1]),
         ("dollar_impact", 99999.0),
         ("incident_date", "2025-03-04"),
+        ("severity", "Critical"),
     ],
 )
 def test_a_value_that_is_not_in_the_document_is_removed_and_reviewed(database, settings, field, value):
