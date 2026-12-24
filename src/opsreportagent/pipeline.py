@@ -20,6 +20,7 @@ from langgraph.graph import END, START, StateGraph
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from .checks import invalid_values, unsupported_values
 from .config import Settings
 from .db import Document, Extraction, Run, utcnow
 from .llm import get_llm, structured_complete
@@ -48,6 +49,7 @@ class PipelineState(TypedDict, total=False):
     classify_confidence: float
     confidence: float
     needs_review: bool
+    review_reason: str | None
     hard_failed: bool
     summary_errors: list[str]
     classify_errors: list[str]
@@ -119,7 +121,14 @@ def _node_load(state: PipelineState, ctx: PipelineContext) -> PipelineState:
     }
 
 
+def _is_empty(state: PipelineState) -> bool:
+    """No text to read, for example a scanned PDF. A model would only guess."""
+    return not state["raw_text"].strip()
+
+
 def _node_summarize(state: PipelineState, ctx: PipelineContext) -> PipelineState:
+    if _is_empty(state):
+        return {"summary": "", "key_points": [], "summary_errors": []}
     inputs = {"document": state["raw_text"], "taxonomy": TAXONOMY}
     completion = structured_complete(ctx.llm, ctx.summarize_prompt, inputs, ctx.hints)
     if not completion.ok:
@@ -132,6 +141,8 @@ def _node_summarize(state: PipelineState, ctx: PipelineContext) -> PipelineState
 
 
 def _node_classify(state: PipelineState, ctx: PipelineContext) -> PipelineState:
+    if _is_empty(state):
+        return {"classify_errors": [], "classify_confidence": 0.0}
     inputs = {"document": state["raw_text"], "taxonomy": TAXONOMY}
     completion = structured_complete(ctx.llm, ctx.classify_prompt, inputs, ctx.hints)
     if not completion.ok:
@@ -145,12 +156,14 @@ def _node_classify(state: PipelineState, ctx: PipelineContext) -> PipelineState:
 
 
 def _node_extract(state: PipelineState, ctx: PipelineContext) -> PipelineState:
+    if _is_empty(state):
+        return {"extract_errors": ["the document has no text"], "hard_failed": True}
     inputs = {
         "document": state["raw_text"],
         "taxonomy": TAXONOMY,
         "today": date.today().isoformat(),
     }
-    completion = structured_complete(ctx.llm, ctx.extract_prompt, inputs, ctx.hints)
+    completion = structured_complete(ctx.llm, ctx.extract_prompt, inputs, ctx.hints, invalid_values)
     if not completion.ok:
         return {"extract_errors": completion.errors, "hard_failed": True}
     payload = completion.payload
@@ -174,7 +187,12 @@ def _node_validate(state: PipelineState, ctx: PipelineContext) -> PipelineState:
     confidence = float(state.get("confidence", 0.0))
 
     if hard_failed:
-        return {"confidence": 0.0, "needs_review": True, "hard_failed": True}
+        return {
+            "confidence": 0.0,
+            "needs_review": True,
+            "review_reason": "rejected: " + "; ".join(state.get("extract_errors", [])),
+            "hard_failed": True,
+        }
 
     # Disagreement between the dedicated classifier and the extractor is a
     # strong signal of uncertainty: keep the extractor's answer and lower
@@ -184,14 +202,30 @@ def _node_validate(state: PipelineState, ctx: PipelineContext) -> PipelineState:
     disagreement = bool(state.get("classify_errors")) or (
         classified is not None and extracted is not None and classified != extracted
     )
+    reasons = []
     if disagreement:
         confidence = min(confidence, 0.5)
+        reasons.append(
+            "classifier output was invalid"
+            if state.get("classify_errors")
+            else f"classifier said {classified}, extractor said {extracted}"
+        )
+    elif confidence < ctx.threshold:
+        reasons.append(f"model confidence {confidence:.2f}")
+
+    # A value that is not in the document is removed, whatever confidence the model claims.
+    unsupported = unsupported_values(dict(state), state["raw_text"])
+    if unsupported:
+        confidence = min(confidence, 0.5)
+        reasons.extend(unsupported.values())
 
     return {
+        **dict.fromkeys(unsupported),
         "category": extracted or classified,
         "subcategory": state.get("subcategory") or state.get("classified_subcategory"),
         "confidence": confidence,
-        "needs_review": confidence < ctx.threshold,
+        "needs_review": bool(unsupported) or confidence < ctx.threshold,
+        "review_reason": "; ".join(reasons) or None,
         "hard_failed": False,
     }
 
@@ -210,6 +244,7 @@ def _node_persist(state: PipelineState, ctx: PipelineContext) -> PipelineState:
         summary=state.get("summary"),
         confidence=float(state.get("confidence", 0.0)),
         needs_review=bool(state.get("needs_review", True)),
+        review_reason=state.get("review_reason"),
         prompt_version=ctx.prompt_version,
         prompt_hash=ctx.extract_prompt.sha256,
         model=ctx.settings.model,
@@ -312,7 +347,7 @@ def run_batch(
     run.provider = settings.llm_provider
     run.model = settings.model
     run.prompt_version = prompt_version
-    session.flush()
+    session.commit()
 
     extracted = 0
     needs_review = 0
@@ -323,7 +358,13 @@ def run_batch(
         try:
             final = graph.invoke({"document_id": document.id})
         except Exception as exc:  # noqa: BLE001 - keep the batch going
+            session.rollback()
             failures.append(f"{document.source_path}: {exc}")
+            reason = f"rejected: {type(exc).__name__}: {exc}"
+            _node_persist({"document_id": document.id, "review_reason": reason}, ctx)
+            session.commit()
+            extracted += 1
+            needs_review += 1
             hard_failed += 1
             continue
         extracted += 1

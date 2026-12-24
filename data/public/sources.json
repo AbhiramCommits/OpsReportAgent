@@ -1,0 +1,472 @@
+[
+ {
+  "file": "osha_00.docx",
+  "url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=221015779",
+  "title": "Accident Report Detail",
+  "lines": [
+   "Accident Summary Nr: 221015779 - Employee suffers aneurysm and dies",
+   "Inspection: 342837887",
+   "Establishment Name: PUBLIX SUPER MARKETS, INC.",
+   "Abstract",
+   "At 8:30 p.m. on December 2, 2017, an employee was backing up a floor cleaningmachine and collapsed.  The employee suffered a possible aneurysm and died."
+  ],
+  "gold": {
+   "category": "Safety Incident",
+   "incident_date": "2017-12-02",
+   "vendor": null,
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "osha_01.docx",
+  "url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=220846067",
+  "title": "Accident Report Detail",
+  "lines": [
+   "Accident Summary Nr: 220846067 - Employee Falls From Ladder And Dies From Blunt Force Head Tr",
+   "Inspection: 341410017",
+   "Establishment Name: PUBLIX SUPER MARKETS, INC.",
+   "Abstract",
+   "At approximately 6:00 a.m. on April 17, 2016, Employee #1 was dusting decorativetile in the bakery area. He used a ladder to reach the decorative tiles. As hewas cleaning them, he lost his balance and fell approximately 3.5 ft. He struckhis head on the tiled floor and died from blunt force head trauma.trauma."
+  ],
+  "gold": {
+   "category": "Safety Incident",
+   "incident_date": "2016-04-17",
+   "vendor": null,
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "osha_02.docx",
+  "url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=220701296",
+  "title": "Accident Report Detail",
+  "lines": [
+   "Accident Summary Nr: 220701296 - Employee is killed in a fall from an elevated scissor lift p",
+   "Inspection: 340192947",
+   "Establishment Name: PUBLIX SUPER MARKETS, INC.",
+   "Abstract",
+   "At approximately 7:15 a.m. on January 19, 2015, an employee was unloading atruck with a pallet jack from an elevated scissor lift platform. He fellbackward from a platform that was 55 inches high. The hydraulic, scissor liftplatform did not have a guardrail on the back side. The employee struck his headon the concrete floor and the employee was taken to the hospital where died.died."
+  ],
+  "gold": {
+   "category": "Safety Incident",
+   "incident_date": "2015-01-19",
+   "vendor": null,
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "osha_03.docx",
+  "url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=200677532",
+  "title": "Accident Report Detail",
+  "lines": [
+   "Accident Summary Nr: 200677532 - Injured Employee Dies of Heart Failure While in Hospital",
+   "Inspection: 312149420",
+   "Establishment Name: PUBLIX SUPER MARKETS, INC.",
+   "Abstract",
+   "Employee #1 had suffered a foot injury on July 25, 2008, after she tripped on abread rack while working at the bakery department. Employee #1's injury had worsened due to diabetes and resulted in having her toe amputated. While recoveringfrom the amputation procedure, Employee #1 suffered heart failure and was pronounced dead at the hospital on September 23, 2008."
+  ],
+  "gold": {
+   "category": "Safety Incident",
+   "incident_date": "2008-07-25",
+   "vendor": null,
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "osha_04.docx",
+  "url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=200714061",
+  "title": "Accident Report Detail",
+  "lines": [
+   "Accident Summary Nr: 200714061 - Employee Dies from Heart Attack",
+   "Inspection: 314277005",
+   "Establishment Name: KROGER FOOD STORE #491",
+   "Abstract",
+   "On January 12, 2011, Employee #1 and a coworker were working at a grocery store,relocating shopping carts from the parking lot to a designated location at theentrance of the store. The coworker was the first to return a batch of carts tothe designated area, with Employee #1 right behind him. While Employee #1 was storing the remainder of his carts, the coworker went back out to the parking lotto retrieve additional carts. As the coworker returned with more carts, enteringthe designated storage area, he discovered Employee #1 on the floor. Employee #1 was suffering from a heart attack. Emergency services were contacted, while the coworker rendered CPR. Employee #1 was taken to a nearby hospital, where he died."
+  ],
+  "gold": {
+   "category": "Safety Incident",
+   "incident_date": "2011-01-12",
+   "vendor": null,
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "osha_05.docx",
+  "url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=200713600",
+  "title": "Accident Report Detail",
+  "lines": [
+   "Accident Summary Nr: 200713600 - Employee Dies of Heart Attack While Removing Boxes",
+   "Inspection: 311949168",
+   "Establishment Name: KROGER STORE 537",
+   "Abstract",
+   "On June 18, 2008, an employee removing boxes of produce from pallets was found unconscious. The employee died of apparent heart attack."
+  ],
+  "gold": {
+   "category": "Safety Incident",
+   "incident_date": "2008-06-18",
+   "vendor": null,
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "osha_06.docx",
+  "url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=220374367",
+  "title": "Accident Report Detail",
+  "lines": [
+   "Accident Summary Nr: 220374367 - Employee trips and later is killed",
+   "Inspection: 338058415",
+   "Establishment Name: KROGER CO.",
+   "Abstract",
+   "On December 5, 2012, an employee was stocking shelves in the beer and wine areawhen the employee tripped over a section of damaged wood flooring that wassticking up. The employee received a broken hip that required surgery and laterdied from complications resulting from the surgery."
+  ],
+  "gold": {
+   "category": "Safety Incident",
+   "incident_date": "2012-12-05",
+   "vendor": null,
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "fda_00.pdf",
+  "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0210-2026%22",
+  "title": "Enforcement Report - Food",
+  "lines": [
+   "Recall Number: H-0210-2026",
+   "Classification: Class I",
+   "Status: Terminated",
+   "Recalling Firm: WFM Purchasing, LP",
+   "Austin, TX",
+   "Recall Initiation Date: 10/27/2025",
+   "Report Date: 12/3/2025",
+   "Product Description: Whatcom Blue Sliced cheese; Sliced and packaged in deli plastic wrap with Whole Foods Scale labels.",
+   "Product Quantity: 411 lbs total",
+   "Reason for Recall: Twin Sisters Creamery's recall of cheese products due to WSDA testing that identified potential STEC and E. coli O103 contamination. Whole Foods Market received affected products through distributor Peterson Company and sold them by weight with store-generated labels.",
+   "Distribution Pattern: Washington and Oregon"
+  ],
+  "gold": {
+   "category": "Food Safety",
+   "incident_date": "2025-10-27",
+   "vendor": "Twin Sisters Creamery",
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "fda_01.pdf",
+  "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0691-2026%22",
+  "title": "Enforcement Report - Food",
+  "lines": [
+   "Recall Number: H-0691-2026",
+   "Classification: Class I",
+   "Status: Ongoing",
+   "Recalling Firm: Griffith Foods Inc.",
+   "Alsip, IL",
+   "Recall Initiation Date: 3/11/2026",
+   "Report Date: 5/13/2026",
+   "Product Description: Costco Service Deli Department 63 MEATLOAF SEASONING MORE FLV Pack Size: 4-5lb. Bags Net Weight: 20lbs Allergy Information: CONTAINS: MILK, WHEAT Packed BY: Griffith Foods STONECREST, GA 30058",
+   "Product Quantity: 2,374/4/5lb bags",
+   "Reason for Recall: Potential Salmonella contamination. The firm was notified from their supplier that the nonfat dry milk may be contaminated with Salmonella.",
+   "Distribution Pattern: Product was shipped to the following states: AZ, CA, CO, FL, GA, IL, LA, MD, MI, NC, PA, SC, TN, TX & WA."
+  ],
+  "gold": {
+   "category": "Food Safety",
+   "incident_date": "2026-03-11",
+   "vendor": "Griffith Foods Inc.",
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "fda_02.pdf",
+  "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0236-2026%22",
+  "title": "Enforcement Report - Food",
+  "lines": [
+   "Recall Number: H-0236-2026",
+   "Classification: Class II",
+   "Status: Terminated",
+   "Recalling Firm: VENTURA FOODS LLC",
+   "Irvine, CA",
+   "Recall Initiation Date: 11/6/2025",
+   "Report Date: 12/10/2025",
+   "Product Description: Publix Deli Carolina-Style Mustard BBQ Sauce; 96- 2OZ NET WT: 12 LB SKU: 10 026700 16964 6",
+   "Product Quantity: 700 cases",
+   "Reason for Recall: foreign objects (black plastic planting material) in granulated onion",
+   "Distribution Pattern: The firm distributed product to 7 retail customers across 42 locations in the following states; KY, NH, SC, GA, FL, MN, MI, IL, MD, NJ, NC, WI, NE, VA, MO, LA, PA, IN, WA, CO, OK, AR, KS, TX, OH, ND, OR. The firm also distributed product to one customer in Costa Rica."
+  ],
+  "gold": {
+   "category": "Food Safety",
+   "incident_date": "2025-11-06",
+   "vendor": "VENTURA FOODS LLC",
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "fda_03.pdf",
+  "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0631-2025%22",
+  "title": "Enforcement Report - Food",
+  "lines": [
+   "Recall Number: H-0631-2025",
+   "Classification: Class I",
+   "Status: Terminated",
+   "Recalling Firm: Middlefield Original Cheese Cooperative",
+   "Middlefield, OH",
+   "Recall Initiation Date: 8/27/2025",
+   "Report Date: 10/1/2025",
+   "Product Description: 1) Middlefield Original Cheese Co-op All Natural Pepper Jack Cheese, packaged as 5 lb. loaves wrapped in plastic and packed 2 loaves per case (distribution) or 8 loaves per case (retail), or sliced and packaged as 2 lb. deli bags and packed 5 bags per case  2) Middlefield Original Cheese Co-op Pepper Jack, 5 lb., shredded and packaged in a plastic bag, packed 4 bags per case",
+   "Product Quantity: 364.125 cases (7,455 lbs.) (total)",
+   "Reason for Recall: Potential contamination with Listeria monocytogenes",
+   "Distribution Pattern: OH, PA, WI, TX"
+  ],
+  "gold": {
+   "category": "Food Safety",
+   "incident_date": "2025-08-27",
+   "vendor": "Middlefield Original Cheese Cooperative",
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "fda_04.pdf",
+  "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0539-2025%22",
+  "title": "Enforcement Report - Food",
+  "lines": [
+   "Recall Number: H-0539-2025",
+   "Classification: Class I",
+   "Status: Terminated",
+   "Recalling Firm: Reser's Fine Foods, Inc.",
+   "Beaverton, OR",
+   "Recall Initiation Date: 7/16/2025",
+   "Report Date: 8/20/2025",
+   "Product Description: Signature Cafe Premium Tuna Salad, net wt. 3lb (48oz). Foodservice item to be used by deli. Product is packaged in clear plastic tub with printed white lid. Keep Refrigerated.    Distributed by Lucerne Foods, PO Box 99, Pleasanton, CA.   UPC on 3lb. TUB: 71117 06036  GTIN on Master Case (2/3# per case): 10071117060369",
+   "Product Quantity: 165 cases",
+   "Reason for Recall: Tuna Salad products are recalled due to potential contamination with Listeria monocytogenes because products containing Newly Weds Foods  recalled Japanese Style Breadcrumbs.",
+   "Distribution Pattern: Distributed in AR, CO, FL, GA, IA, IL, IN, KS, KY, LA, MA, MD, MI, MN, MO, MS, ND, NE, NH, NJ, NM, NY, OH, OK, PA, TN, TX, VA, and WI."
+  ],
+  "gold": {
+   "category": "Food Safety",
+   "incident_date": "2025-07-16",
+   "vendor": "Reser's Fine Foods, Inc.",
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "fda_05.pdf",
+  "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0088-2026%22",
+  "title": "Enforcement Report - Food",
+  "lines": [
+   "Recall Number: H-0088-2026",
+   "Classification: Class I",
+   "Status: Terminated",
+   "Recalling Firm: Sprouts Farmers Market",
+   "Phoenix, AZ",
+   "Recall Initiation Date: 10/8/2025",
+   "Report Date: 10/29/2025",
+   "Product Description: Sprouts Smoked Mozzarella Pasta Salad, RTE Pasta Salad, Refrigerated, 5 day shelf life, packaged into plastic containers at Deli counter and into 16oz plastic grab & go containers, weight dependent on customer request, UPC 2-15587-00000 (from service case) and 2-15786-00000 (from Grab & Go), Sprouts Farmers Market 5455 E High St., Suite 111 Phoenix, AZ 85054.",
+   "Product Quantity: 4896 pasta kits",
+   "Reason for Recall: Product may contain Listeria monocytogenes.",
+   "Distribution Pattern: Distributed in AL, AZ, CA, CO, DE, FL, GA, KS, LA, MD, MO, NC, NJ, NM, NV, OK, PA, SC, TN, TX, UT, VA, WA, and WY."
+  ],
+  "gold": {
+   "category": "Food Safety",
+   "incident_date": "2025-10-08",
+   "vendor": null,
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "fda_06.pdf",
+  "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0094-2026%22",
+  "title": "Enforcement Report - Food",
+  "lines": [
+   "Recall Number: H-0094-2026",
+   "Classification: Class I",
+   "Status: Terminated",
+   "Recalling Firm: The Kroger Co",
+   "Cincinnati, OH",
+   "Recall Initiation Date: 9/26/2025",
+   "Report Date: 10/29/2025",
+   "Product Description: Basil Pesto Bowtie Pasta Salad, packaged in plastic containers with various weights, with UPC 217573-1XXXX (sold at deli service counters) or UPC 217573-2XXXX (sold as Grab-n-Go packages in deli departments), under the banners Kroger, Baker's, City Market, Dillons, Fred Meyer, Fry's, Gerbes, King Soopers, Payless, Ralphs and Smith's",
+   "Product Quantity: 5,567.4 lbs.",
+   "Reason for Recall: Store-made deli items contain a pasta ingredient that was recalled due to potential Listeria monocytogenes",
+   "Distribution Pattern: AK, AL, AR, AZ, CA, CO, GA, ID, IL, IN, KS, KY, LA, MI, MO, MS, MT, NE, NM, NV, OH, OR, SC, TN, TX, UT, WA and WV"
+  ],
+  "gold": {
+   "category": "Food Safety",
+   "incident_date": "2025-09-26",
+   "vendor": null,
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "fda_07.pdf",
+  "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0761-2026%22",
+  "title": "Enforcement Report - Food",
+  "lines": [
+   "Recall Number: H-0761-2026",
+   "Classification: Class II",
+   "Status: Terminated",
+   "Recalling Firm: Target Corporation",
+   "Minneapolis, MN",
+   "Recall Initiation Date: 4/24/2026",
+   "Report Date: 5/13/2026",
+   "Product Description: Good & Gather Fresh from Our Deli.  Sesame Teriyaki Chicken with Rice.  Net Wt 18.0 oz (1.125lb).  Keep Refrigerated.  DPCI # 878-02-0227.  UPC (01) 00250086000009 (3922) 00999.   Distributed by SuperTarget Mpls, MN  55403.",
+   "Product Quantity: 558 units",
+   "Reason for Recall: Undeclared allergens (sesame and soy)",
+   "Distribution Pattern: AL, AZ, CA, CO, FL, GA, IA, IL, IN, KS, LA, MN, MO, NC, ND, NE, OK, TN, TX, UT, VA, WI"
+  ],
+  "gold": {
+   "category": "Food Safety",
+   "incident_date": "2026-04-24",
+   "vendor": null,
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "fda_08.pdf",
+  "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0045-2025%22",
+  "title": "Enforcement Report - Food",
+  "lines": [
+   "Recall Number: H-0045-2025",
+   "Classification: Class I",
+   "Status: Terminated",
+   "Recalling Firm: Big Y Supermarkets",
+   "Springfield, MA",
+   "Recall Initiation Date: 5/21/2025",
+   "Report Date: 6/25/2025",
+   "Product Description: Big Y various sandwiches made to order at deli counter (Subs (small, large, supersub), wrap, panini, grinders);  UPC Codes: 22172700000, 22178100000, 22247700000, 22314200000, 22314300000, 22314400000, 22314500000, 22314600000, 22314700000, 22314800000, 22314900000, 22315000000, 22315100000, 22315200000, 22315300000, 22315400000, 22315500000, 22315600000, 22315700000, 22315800000, 22315900000, 22316000000, 22316100000, 22316200000, 22316300000, 22316400000, 22316500000, 22316600000, 22317500000, 22317600000, 22317800000, 22318000000, 22318200000, 22318300000, 22318500000, 22318600000, 22318700000, 22320000000, 22320500000, 22321300000, 22321400000, 22321500000, 22321600000, 22321700000, 22331200000, 22335900000, 22336000000, 22336100000, 22336200000, 22336300000, 22336400000, 22336500000, 22336600000, 22336700000, 22337400000, 22358500000, 22358600000, 22361700000, 22361800000, 22366400000, 22659200000, 22659300000, 22682600000, 22682700000, 22902300000, 22902400000, 22923000000, 22976300000, 22979500000, 22994500000",
+   "Product Quantity: 6,447 units",
+   "Reason for Recall: Contains cucumber contaminated with Salmonella recalled by Bedner Growers Inc.",
+   "Distribution Pattern: MA, CT"
+  ],
+  "gold": {
+   "category": "Food Safety",
+   "incident_date": "2025-05-21",
+   "vendor": "Bedner Growers Inc.",
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "fda_09.pdf",
+  "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0449-2026%22",
+  "title": "Enforcement Report - Food",
+  "lines": [
+   "Recall Number: H-0449-2026",
+   "Classification: Class II",
+   "Status: Terminated",
+   "Recalling Firm: WinCo Foods LLC",
+   "Boise, ID",
+   "Recall Initiation Date: 1/15/2026",
+   "Report Date: 2/11/2026",
+   "Product Description: WinCo Foods Deli Margherita Pizza Thin Crust, Item #67279. Net wt. 17oz. UPC 0267279 807987. Product is Take & Bake and sold refrigerated in a plastic flexible film as a single retail unit with a 5 day Sell-By date.  Distributed by WinCo Foods 650 N. Armstrong Pl. Boise, ID.",
+   "Product Quantity: 5066 cases",
+   "Reason for Recall: Product may contain foreign material (metal fragments).",
+   "Distribution Pattern: Distributed in AZ, CA, ID, MT, NV, OK, OR, TX, UT, and WA."
+  ],
+  "gold": {
+   "category": "Food Safety",
+   "incident_date": "2026-01-15",
+   "vendor": null,
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "doj_00.eml",
+  "url": "https://www.justice.gov/usao-dc/pr/enhanced-second-degree-theft-charges-filed-cvs-retail-store-theft-northwest",
+  "title": "Enhanced Second-Degree Theft Charges Filed for CVS Retail Store Theft in Northwest",
+  "html": "<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; WASHINGTON – [name removed], 37, of Washington, D.C., was indicted by a grand jury in the Superior Court of the District of Columbia on one count of felony second-degree theft stemming from events occurring on March 12, 2025, announced U.S. Attorney Edward R. Martin, Jr. and Chief Pamela Smith, of the Metropolitan Police Department (MPD).&nbsp;</p><p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A grand jury indicted [name removed] on April 9, 2025. Arraignment is scheduled for on April 29..&nbsp;</p><p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; According to the government’s evidence, on March 12, 2025, the defendant entered the CVS located at 2009 8<sup>th</sup> Street NW, Washington, DC 20001 with a reusable bag. The manager of the CVS saw him place several items in his bag and called the police. MPD officers arrived on the scene and observed the defendant walking furtively throughout the store. The officers observed [name removed] attempt to leave the store without paying for the items. One officer, who was familiar with the defendant, stopped him as he was leaving the store. [name removed] exclaimed, “I ain’t left the premises!” The officer then delivered the stolen items to the manager, which consisted of several bottles of toothpaste, socks, and other merchandise valued at $133.27.&nbsp;</p><p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [name removed] has two or more prior theft convictions, though not from the same occasion, and therefore is subject to enhanced penalties for his alleged theft, including a mandatory minimum sentence of one year in jail for each count of theft for which he is indicted.</p><p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This case was investigated by the Metropolitan Police Department and the U.S. Attorney’s Office for the District of Columbia. It is being prosecuted by Assistant U.S. Attorney David Liss.</p><p><em>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; An indictment is merely an allegation and all defendants are presumed innocent until proven guilty beyond a reasonable doubt in a court of law.&nbsp;&nbsp;</em></p>",
+  "sent": 1744286400,
+  "gold": {
+   "category": "Inventory Shrink",
+   "incident_date": "2025-03-12",
+   "vendor": null,
+   "dollar_impact": 133.27
+  }
+ },
+ {
+  "file": "doj_01.eml",
+  "url": "https://www.justice.gov/usao-dc/pr/district-man-indicted-enhanced-second-degree-theft-theft-nordstrom-rack-retail-store",
+  "title": "District Man Indicted on Enhanced Second-Degree Theft for Theft from Nordstrom Rack Retail Store in Northwest",
+  "html": "<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; WASHINGTON – [name removed], 46, of Washington, D.C., was indicted by a grand jury in the Superior Court of the District of Columbia on one count of felony second-degree theft stemming from events occurring on April 26, 2024, announced U.S. Attorney Matthew M. Graves and Chief Pamela Smith, of the Metropolitan Police Department (MPD).</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [name removed] was indicted on May 22, 2024, and will be arraigned on May 29, 2024, at a hearing before a Superior Court judge.</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; According to the government’s evidence, on April 26, 2024, [name removed] took merchandise without paying from the Nordstrom Rack store located in Northwest, Washington, D.C. [name removed] was located and arrested after investigation by the Metropolitan Police Department. &nbsp;</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [name removed] has two or more prior theft convictions, though not from the same occasion, and therefore is subject to enhanced penalties for his alleged theft, including a mandatory minimum sentence of one year in jail for each count of theft for which he is indicted.</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Since September 1, 2023, including the aforementioned case, the United States Attorney’s Office for the District of Columbia has indicted 45 cases involving a felony second-degree theft charge based on a defendant’s two or more prior theft convictions, not from the same occasion.</p>\n\n<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This case was investigated by the Metropolitan Police Department (MPD) and the U.S. Attorney’s Office for the District of Columbia. It is being prosecuted by Assistant U.S. Attorney Joseph Granzotto.</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <i>An indictment is merely a formal charge that a defendant has committed a violation of criminal laws and every defendant is presumed innocent until, and unless, proven guilty.&nbsp; </i></p>",
+  "sent": 1716465600,
+  "gold": {
+   "category": "Inventory Shrink",
+   "incident_date": "2024-04-26",
+   "vendor": null,
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "doj_02.eml",
+  "url": "https://www.justice.gov/usao-dc/pr/district-man-indicted-enhanced-second-degree-theft-theft-ross-retail-store-northeast-0",
+  "title": "District Man Indicted on Enhanced Second-Degree Theft For Theft from Target Retail Store in Northwest",
+  "html": "<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; WASHINGTON – On Wednesday, April 10, 2024, [name removed], 38, of Washington, D.C., was indicted by a grand jury in the Superior Court of the District of Columbia on one count of felony second-degree theft stemming from events occurring on March 28, 2024, U.S. Attorney Matthew M. Graves and Chief Pamela Smith, of the Metropolitan Police Department (MPD) announced.</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [name removed] is to be arraigned on May 1, 2024, at a hearing before a Superior Court judge.</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; According to the government’s evidence, on March 28, 2024, [name removed] took store merchandise without paying from the Target store in Northwest, Washington, D.C. Mr. [name removed] was arrested after investigation by the Metropolitan Police Department. &nbsp;&nbsp;&nbsp;</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mr. [name removed] has two or more prior theft convictions, though not from the same occasion, and therefore is subject to enhanced penalties for his alleged theft, including a mandatory minimum sentence of one year in jail for each count of theft for which he is indicted.</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Since September 1, 2023, including the aforementioned case, the United States Attorney’s Office for the District of Columbia has indicted 39 cases involving a felony second-degree theft charge based on a defendant’s two or more prior theft convictions, not from the same occasion.</p>\n\n<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This case was investigated by the Metropolitan Police Department (MPD) and the U.S. Attorney’s Office for the District of Columbia. It is being prosecuted by Special Assistant U.S. Attorney Lauren Gaskin.</p>\n\n<p><i>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; An indictment is merely a formal charge that a defendant has committed a violation of criminal laws and every defendant is presumed innocent until, and unless, proven guilty</i></p>",
+  "sent": 1712923200,
+  "gold": {
+   "category": "Inventory Shrink",
+   "incident_date": "2024-03-28",
+   "vendor": null,
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "doj_03.eml",
+  "url": "https://www.justice.gov/usao-dc/pr/district-man-indicted-enhanced-second-degree-theft-theft-cvs-retail-store-southeast",
+  "title": "District Man Indicted on Enhanced Second-Degree Theft for Theft from CVS Retail Store in Southeast",
+  "html": "<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; WASHINGTON – On Wednesday, May 1, 2024, [name removed], 37, of Washington, D.C., was indicted by a grand jury in the Superior Court of the District of Columbia on one count of felony second-degree theft stemming from events occurring on January 17, 2024, U.S. Attorney Matthew M. Graves and Chief Pamela Smith, of the Metropolitan Police Department (MPD) announced.</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [name removed] is to be arraigned on May 22 2024, at a hearing before a Superior Court judge.</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; According to the government’s evidence, on January 17, 2024, [name removed] took merchandise without paying from the CVS store in Southeast, Washington, D.C. He was located and arrested after investigation by the Metropolitan Police Department. &nbsp;</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [name removed] has two or more prior theft convictions, though not from the same occasion, and therefore is subject to enhanced penalties for his alleged theft, including a mandatory minimum sentence of one year in jail for each count of theft for which he is indicted.</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Since September 1, 2023, including the aforementioned case, the United States Attorney’s Office for the District of Columbia has indicted 42 cases involving a felony second-degree theft charge based on a defendant’s two or more prior theft convictions, not from the same occasion.</p>\n\n<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This case was investigated by the Metropolitan Police Department and the U.S. Attorney’s Office for the District of Columbia. It is being prosecuted by Assistant U.S. Attorney Anne Cotter.</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <i>An indictment is merely a formal charge that a defendant has committed a violation of criminal laws and every defendant is presumed innocent until, and unless, proven guilty.</i></p>",
+  "sent": 1714651200,
+  "gold": {
+   "category": "Inventory Shrink",
+   "incident_date": "2024-01-17",
+   "vendor": null,
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "doj_04.eml",
+  "url": "https://www.justice.gov/usao-dc/pr/district-man-indicted-enhanced-second-degree-theft-theft-cvs-retail-store-northwest",
+  "title": "District Man Indicted on Enhanced Second-Degree Theft  For Theft from CVS Retail Store in Northwest",
+  "html": "<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; WASHINGTON – On Wednesday, April 10, 2024, [name removed], 61, of Washington, D.C., was indicted by a grand jury in the Superior Court of the District of Columbia on one count of felony second-degree theft stemming from events occurring on February 23, 2024, U.S. Attorney Matthew M. Graves and Chief Pamela Smith, of the Metropolitan Police Department (MPD) announced.</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [name removed] is to be arraigned on April 30, 2024, at a hearing before a Superior Court judge.</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; According to the government’s evidence, on February 23, 2024, [name removed] took merchandise without paying from the CVS store in Northwest, Washington, D.C. [name removed] was located and arrested after investigation by the Metropolitan Police Department. &nbsp;</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [name removed] has two or more prior theft convictions, though not from the same occasion, and therefore is subject to enhanced penalties for his alleged theft, including a mandatory minimum sentence of one year in jail for each count of theft for which he is indicted.</p>\n\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Since September 1, 2023, including the aforementioned case, the United States Attorney’s Office for the District of Columbia has indicted 39 cases involving a felony second-degree theft charge based on a defendant’s two or more prior theft convictions, not from the same occasion.</p>\n\n<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This case was investigated by the Metropolitan Police Department and the U.S. Attorney’s Office for the District of Columbia. It is being prosecuted by Assistant U.S. Attorney Anne Cotter.</p>\n\n<p><i>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; An indictment is merely a formal charge that a defendant has committed a violation of criminal laws and every defendant is presumed innocent until, and unless, proven guilty. </i></p>",
+  "sent": 1712923200,
+  "gold": {
+   "category": "Inventory Shrink",
+   "incident_date": "2024-02-23",
+   "vendor": null,
+   "dollar_impact": null
+  }
+ },
+ {
+  "file": "doj_05.eml",
+  "url": "https://www.justice.gov/usao-nh/pr/new-york-man-pleads-guilty-string-retail-thefts",
+  "title": "New York Man Pleads Guilty to String of Retail Thefts",
+  "html": "<p>CONCORD – A New York man pleaded guilty today in federal court in Concord to transporting stolen goods across state lines, U.S. Attorney Jane E. Young announced.</p>\n\n<p>[name removed], 32, pleaded guilty to Transportation of Stolen Goods. &nbsp;U.S. District Court Judge Paul J. Barbadoro scheduled sentencing for November 6, 2023.</p>\n\n<p>[name removed] and his co-defendant, [name removed], traveled to Lowe’s and Home Depots across the northeastern United States, including New Hampshire, Massachusetts, Rhode Island, Connecticut, New York, and New Jersey. They stole high-value commercial items, such as circuit breakers. They were seen on surveillance footage grabbing products off shelves, placing them into large plastic bags, and walking out of the stores.&nbsp; In total, they stole $195,604.76 worth of products across 23 separate thefts.&nbsp; They also attempted to steal another $46,619.07 worth of products during 11 additional unsuccessful thefts.&nbsp; The stolen products were brought back to New York, where both [name removed] and [name removed] lived.&nbsp;</p>\n\n<p>[name removed] is currently in state custody in New York and will be transported by law enforcement to New Hampshire.&nbsp;</p>\n\n<p>The charging statute provides a sentence of no greater than 10 years in prison, 3 years of supervised release, and a fine of $250,000. Sentences are imposed by a federal district court judge based upon the U.S. Sentencing Guidelines and statutes which govern the determination of a sentence in a criminal case.</p>\n\n<p>Federal Bureau of Investigation led the investigation. Valuable assistance was provided by the Hillsborough County Attorney’s Office, the Rockingham County Attorney’s Office, the Rochester Police Department, the Suffolk County District Attorney’s Office in New York, Seabrook Police Department, Nashua Police Department, Windham Police Department, and Derry Police Department. Assistant U.S. Attorney Alexander S. Chen is prosecuting the case. &nbsp;</p>\n\n<p>&nbsp;</p>\n\n<p>###</p>",
+  "sent": 1690804800,
+  "gold": {
+   "category": "Inventory Shrink",
+   "incident_date": null,
+   "vendor": null,
+   "dollar_impact": 195604.76
+  }
+ },
+ {
+  "file": "doj_06.eml",
+  "url": "https://www.justice.gov/usao-ri/pr/michigan-man-sentenced-multi-state-retail-crime-theft-scheme",
+  "title": "Michigan Man Sentenced in Multi-State Retail Crime Theft Scheme",
+  "html": "<p>PROVIDENCE – A Michigan man has been sentenced in U.S. District Court in Rhode Island for his role in a multi-state wire fraud conspiracy that defrauded a Rhode Island-based retailer of approximately $140,000, announced Interim United States Attorney Charles Calenda.</p><p>[name removed], 27, of Flint, MI, was sentenced on January 7, 2026, by U.S. District Court Judge Mary S. McElroy to time served and three years of supervised release.&nbsp;</p><p>From at least June 2022 through April 3, 2024, [name removed] and co-conspirators used fraudulent debit and credit cards at retail outlets in at least 11 states, including Rhode Island, to obtain merchandise and pre-paid gift cards. When fraudulent cards were declined, they directed the cashier to complete the transaction by pushing the “cash tendered” button; however, no cash was tendered. As a result of this scheme, the gift cards were loaded with U.S. Currency, ranging from $199 to $500.</p><p>The fraudulently obtained gift cards were used to purchase additional gift cards and to pay for goods and services, including lodging, meals, groceries, car repairs, utilities, gas, and convenience store items.</p><p>The Rhode Island-based retailer suffered losses totaling approximately $140,000.</p><p>[name removed], of Flint, MI, one of [name removed]’s co-conspirators, pleaded guilty on November 20, 2024, to a charge of conspiracy to commit wire fraud. She was sentenced to time served, three years federal supervised release, and ordered to pay restitution in the amount of $138,633.01.</p><p>The case was prosecuted by Assistant United States Attorneys Christine D. Lowell and Julianne Klein.</p><p>The matter was investigated by Homeland Security Investigations.</p>",
+  "sent": 1767787200,
+  "gold": {
+   "category": "Inventory Shrink",
+   "incident_date": null,
+   "vendor": null,
+   "dollar_impact": 140000
+  }
+ },
+ {
+  "file": "doj_07.eml",
+  "url": "https://www.justice.gov/usao-ndga/pr/man-indicted-over-800000-worth-retail-theft",
+  "title": "Man Indicted for Over $800,000 Worth of Retail Theft",
+  "html": "<p>ATLANTA - [name removed] has been arraigned on federal charges of conspiracy and wire fraud in connection with defrauding Home Depot of more than $800,000.&nbsp;</p><p>“[name removed] and a crew of conspirators allegedly used fictitious driver’s licenses and fraudulent debits cards to exploit vulnerabilities within Home Depot’s equipment and tool rental service by stealing more than $800,000,” said U.S. Attorney Ryan K. Buchanan. “Our office is committed to partnering closely with federal, state, and local law enforcement investigators to disrupt these kinds of criminal schemes and to prosecute the individuals who perpetrate them at the expense of corporations.”</p><p>“[name removed]’s retail theft scheme not only resulted in substantial financial loss for Home Depot but highlights the complex and widespread nature of organized retail crime,” said Sean Burke, Acting Special Agent in Charge of FBI Atlanta. “This indictment demonstrates the need for strong and collaborative efforts between the FBI and private-sector partners, to combat such threats effectively.”</p><p>According to U.S. Attorney Buchanan, the charges, and other information presented in court: [name removed] and his co-conspirators allegedly presented fictitious driver’s licenses to Home Depot to conceal their true identities in connection with fraudulent equipment and tool rentals. They also used debit cards with account holder names matching the fictitious licenses in these rentals. These debit cards were frequently issued prior to their use in the fraud scheme and carried the minimal amount of funds sufficient to commit the fraud.</p><p>The co-conspirators then failed to return the rented equipment and tools. Nor did the fraudulent debit cards carry sufficient funds to replace the stolen materials. [name removed] and his co-conspirators allegedly disabled the GPS devices attached to the rental equipment in an effort to avoid detection.&nbsp; They also allegedly used stolen license plates to conceal their involvement in the scheme. In total, [name removed] and his co-conspirators allegedly stole over $800,000 worth of equipment from Home Depot.</p><p>[name removed], 45 of Macon, Georgia, was arraigned before&nbsp;U.S.&nbsp;Magistrate Judge J. Christopher C<strong>.&nbsp;</strong>Bly&nbsp;on October 25, 2024.&nbsp; He was indicted by a federal grand jury on June 25, 2024.</p><p>Members of the public are reminded that the indictment only contains charges.&nbsp; The defendant is presumed innocent of the charges and it will be the government’s burden to prove the defendant’s guilt beyond a reasonable doubt at trial.</p><p>This case is being investigated by the Federal Bureau of Investigation.</p><p>Assistant U.S. Attorney Christopher J. Huber is prosecuting the case.</p><p>For further information please contact the U.S. Attorney’s Public Affairs Office at&nbsp;<a href=\"mailto:USAGAN.PressEmails@usdoj.gov\">USAGAN.PressEmails@usdoj.gov</a> or (404) 581-6016.&nbsp; The Internet address for the U.S. Attorney’s Office for the Northern District of Georgia is&nbsp;<a href=\"http://www.justice.gov/usao-ndga\">http://www.justice.gov/usao-ndga</a>.</p>",
+  "sent": 1730203200,
+  "gold": {
+   "category": "Inventory Shrink",
+   "incident_date": null,
+   "vendor": null,
+   "dollar_impact": 800000
+  }
+ }
+]
