@@ -440,6 +440,11 @@ class LangChainProvider:
             "Respond with a single JSON object that validates against this JSON Schema:\n"
             f"{prompt.schema_json()}"
         )
+        for example in prompt.examples:
+            system += (
+                f"\n\nExample document:\n{example['inputs']['document'].strip()}\n"
+                f"Example output:\n{json.dumps(example['output'], ensure_ascii=False)}"
+            )
         if repair:
             system += f"\n\nYour previous response was rejected: {repair}\nReturn corrected JSON only."
         return [

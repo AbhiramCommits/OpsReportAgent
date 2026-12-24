@@ -182,3 +182,12 @@ def test_an_older_database_gets_the_new_column(tmp_path):
     db.create_all()
     with db.session() as session:
         assert session.query(Extraction).all() == []
+
+
+def test_the_examples_in_a_prompt_file_reach_a_real_model():
+    prompt = load_prompt("extract", "v3")
+    inputs = {"document": "text", "taxonomy": "t", "today": "2026-01-01"}
+    system = LangChainProvider(None, "openai").messages_for(prompt, inputs)[0].content
+    for example in prompt.examples:
+        assert example["inputs"]["document"].strip() in system
+        assert example["output"]["summary"] in system

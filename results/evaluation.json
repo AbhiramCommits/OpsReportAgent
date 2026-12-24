@@ -1,6 +1,6 @@
 {
   "public": {
-    "stub-deterministic-v1": {
+    "stub-deterministic-v1, v2": {
       "documents": 25,
       "prompt": "v2",
       "fields": {
@@ -79,7 +79,7 @@
     }
   },
   "synthetic": {
-    "stub-deterministic-v1": {
+    "stub-deterministic-v1, v2": {
       "documents": 60,
       "prompt": "v2",
       "fields": {

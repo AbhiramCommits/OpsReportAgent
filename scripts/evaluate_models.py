@@ -4,7 +4,7 @@
     python scripts/evaluate_models.py report
 
 ``run`` keeps its database in ``runs/`` and continues where it stopped. ``report`` writes ``results/evaluation.json`` and
-``results/evaluation.md`` from the committed ``results/<set>_<model>.jsonl`` files.
+``results/evaluation.md`` from the committed ``results/<set>_<model>_<prompt>.jsonl`` files.
 """
 
 from __future__ import annotations
@@ -32,7 +32,7 @@ RESULTS = Path("results")
 def run(args: argparse.Namespace) -> None:
     corpus, gold_path = SETS[args.set]
     gold = load_gold(gold_path)
-    name = f"{args.set}_{re.sub(r'[^a-zA-Z0-9.]+', '-', args.model or args.provider)}"
+    name = f"{args.set}_{re.sub(r'[^a-zA-Z0-9.]+', '-', args.model or args.provider)}_{args.prompt}"
     Path("runs").mkdir(exist_ok=True)
     RESULTS.mkdir(exist_ok=True)
     settings = load_settings(
@@ -131,7 +131,7 @@ def report(_: argparse.Namespace) -> None:
     results: dict[str, dict] = {}
     for path in sorted(RESULTS.glob("*_*.jsonl")):
         rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
-        results.setdefault(path.stem.split("_", 1)[0], {})[rows[0]["model"]] = summarise(rows)
+        results.setdefault(path.stem.split("_", 1)[0], {})[f"{rows[0]['model']}, {rows[0]['prompt']}"] = summarise(rows)
     (RESULTS / "evaluation.json").write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
 
     def cell(value: float | None) -> str:

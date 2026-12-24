@@ -4,7 +4,7 @@ Written by `scripts/evaluate_models.py report`.
 
 ## public
 
-| Field | Labelled | stub-deterministic-v1 P / R / F1 |
+| Field | Labelled | stub-deterministic-v1, v2 P / R / F1 |
 | --- | ---: | --- |
 | category | 25 | 0.56 / 0.56 / 0.56 |
 | store_id | 0 | - / - / - |
@@ -13,7 +13,7 @@ Written by `scripts/evaluate_models.py report`.
 | dollar_impact | 4 | 1.00 / 1.00 / 1.00 |
 | severity | 0 | - / - / - |
 
-| | stub-deterministic-v1 |
+| | stub-deterministic-v1, v2 |
 | --- | ---: |
 | documents | 25 |
 | all fields right | 4 |
@@ -30,7 +30,7 @@ Written by `scripts/evaluate_models.py report`.
 
 ## synthetic
 
-| Field | Labelled | stub-deterministic-v1 P / R / F1 |
+| Field | Labelled | stub-deterministic-v1, v2 P / R / F1 |
 | --- | ---: | --- |
 | category | 60 | 0.93 / 0.93 / 0.93 |
 | store_id | 55 | 1.00 / 1.00 / 1.00 |
@@ -39,7 +39,7 @@ Written by `scripts/evaluate_models.py report`.
 | dollar_impact | 55 | 1.00 / 1.00 / 1.00 |
 | severity | 50 | 1.00 / 1.00 / 1.00 |
 
-| | stub-deterministic-v1 |
+| | stub-deterministic-v1, v2 |
 | --- | ---: |
 | documents | 60 |
 | all fields right | 56 |
