@@ -60,7 +60,7 @@
         }
       },
       "all_fields_right": 4,
-      "flagged": 6,
+      "flagged": 7,
       "wrong_and_flagged": 3,
       "wrong_and_not_flagged": 1,
       "rejected": 0,

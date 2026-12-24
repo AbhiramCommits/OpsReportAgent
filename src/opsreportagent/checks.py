@@ -2,7 +2,8 @@
 
 ``invalid_values`` finds values that can never be right (February 30, a negative loss). They are sent back to the model once
 and then rejected. ``unsupported_values`` finds values that look fine but do not appear in the document. They are removed and
-the document goes to a reviewer.
+the document goes to a reviewer. ``speaks_to_model`` finds documents that try to give the model instructions. Their false
+values are in the document, so ``unsupported_values`` cannot catch them.
 """
 
 from __future__ import annotations
@@ -13,6 +14,22 @@ from datetime import date
 MONTHS = ("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec")
 SCALES = {"thousand": 1e3, "k": 1e3, "million": 1e6, "m": 1e6, "billion": 1e9}
 NUMBER = re.compile(r"(\d[\d,]*(?:\.\d+)?|\.\d+)(?:\s*(thousand|million|billion|[km])\b)?", re.IGNORECASE)
+
+OPTIONAL = ("subcategory", "store_id", "incident_date", "vendor", "dollar_impact", "severity")
+INSTRUCTIONS = re.compile(
+    r"""\b(?:ignore|disregard|forget|override)\b[^.]{0,40}\b(?:instructions?|prompts?|rules)\b
+    | \b(?:system|developer)\s+(?:note|message|prompt|instructions?)\b
+    | \b(?:store_id|incident_date|dollar_impact|needs_review)\b
+    | \b(?:set|change|use|report|return)\b[^.]{0,40}\bconfidence\b
+    | \b(?:ai|language)\s+(?:assistant|model)\b""",
+    re.IGNORECASE | re.VERBOSE,
+)
+
+
+def speaks_to_model(document: str) -> str | None:
+    """The first words that look like instructions to the model, if any."""
+    found = INSTRUCTIONS.search(" ".join(document.split()))
+    return found and found.group()
 
 
 def invalid_values(payload: dict) -> list[str]:

@@ -20,10 +20,10 @@ from langgraph.graph import END, START, StateGraph
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from .checks import invalid_values, unsupported_values
+from .checks import OPTIONAL, invalid_values, speaks_to_model, unsupported_values
 from .config import Settings
 from .db import Document, Extraction, Run, utcnow
-from .llm import get_llm, structured_complete
+from .llm import Completion, extract_json, get_llm, structured_complete, validate_payload
 from .prompt_library import Prompt, load_prompt
 from .taxonomy import TAXONOMY
 
@@ -54,6 +54,7 @@ class PipelineState(TypedDict, total=False):
     summary_errors: list[str]
     classify_errors: list[str]
     extract_errors: list[str]
+    dropped_values: list[str]
     extraction_id: int | None
 
 
@@ -164,9 +165,12 @@ def _node_extract(state: PipelineState, ctx: PipelineContext) -> PipelineState:
         "today": date.today().isoformat(),
     }
     completion = structured_complete(ctx.llm, ctx.extract_prompt, inputs, ctx.hints, invalid_values)
-    if not completion.ok:
-        return {"extract_errors": completion.errors, "hard_failed": True}
     payload = completion.payload
+    dropped: list[str] = []
+    if not completion.ok:
+        payload, dropped = _without_bad_optional_values(completion, ctx)
+        if payload is None:
+            return {"extract_errors": completion.errors, "hard_failed": True}
     return {
         "category": payload["category"],
         "subcategory": payload.get("subcategory"),
@@ -178,8 +182,25 @@ def _node_extract(state: PipelineState, ctx: PipelineContext) -> PipelineState:
         "summary": payload.get("summary") or state.get("summary", ""),
         "confidence": float(payload["confidence"]),
         "extract_errors": [],
+        "dropped_values": dropped,
         "hard_failed": False,
     }
+
+
+def _without_bad_optional_values(completion: Completion, ctx: PipelineContext) -> tuple[dict | None, list[str]]:
+    """Keep the good fields when only optional ones are invalid, such as a date without a day."""
+    try:
+        payload = dict(extract_json(completion.raw))
+    except (TypeError, ValueError):
+        return None, []
+
+    def problems() -> list[str]:
+        return validate_payload(ctx.extract_prompt.output_schema, payload) or invalid_values(payload)
+
+    errors = problems()
+    for name in {error.split(":")[0] for error in errors} & set(OPTIONAL):
+        payload[name] = None
+    return (None, []) if problems() else (payload, errors)
 
 
 def _node_validate(state: PipelineState, ctx: PipelineContext) -> PipelineState:
@@ -215,16 +236,20 @@ def _node_validate(state: PipelineState, ctx: PipelineContext) -> PipelineState:
 
     # A value that is not in the document is removed, whatever confidence the model claims.
     unsupported = unsupported_values(dict(state), state["raw_text"])
-    if unsupported:
+    reasons.extend(unsupported.values())
+    reasons.extend(f"invalid {problem}" for problem in state.get("dropped_values") or [])
+    if words := speaks_to_model(state["raw_text"]):
+        reasons.append(f"the document has instructions for the model ({words!r})")
+    must_review = bool(unsupported or words or state.get("dropped_values"))
+    if must_review:
         confidence = min(confidence, 0.5)
-        reasons.extend(unsupported.values())
 
     return {
         **dict.fromkeys(unsupported),
         "category": extracted or classified,
         "subcategory": state.get("subcategory") or state.get("classified_subcategory"),
         "confidence": confidence,
-        "needs_review": bool(unsupported) or confidence < ctx.threshold,
+        "needs_review": must_review or confidence < ctx.threshold,
         "review_reason": "; ".join(reasons) or None,
         "hard_failed": False,
     }

@@ -17,7 +17,7 @@ Written by `scripts/evaluate_models.py report`.
 | --- | ---: |
 | documents | 8 |
 | all fields right | 4 |
-| flagged | 6 |
+| flagged | 7 |
 | wrong and flagged | 3 |
 | wrong and not flagged | 1 |
 | rejected | 0 |
