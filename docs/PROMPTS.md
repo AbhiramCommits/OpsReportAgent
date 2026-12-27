@@ -201,7 +201,7 @@ Document:
 ### Measured performance (this build)
 
 Against the 60-document gold set with the deterministic `stub` provider
-(`run-002`, `reports/scorecard_run-002.md`):
+(`run-002`, `reports/stub/scorecard_run-002.md`):
 
 | field | accuracy |
 | --- | ---: |
@@ -283,7 +283,7 @@ downstream code needed to change.
 v1: the truncated documents gave the category away only in weak phrases that were not
     keywords - 'someone got hurt' (incident_003.pdf), 'something on the hot bar looked wrong'
     (incident_015.pdf), 'the counts do not match' (vendor_notice_027.docx), 'the load was not
-    right' (store_email_051.eml). All four appear in reports/corrections.csv.
+    right' (store_email_051.eml). All four appear in reports/stub/corrections.csv.
 v1: had no keyword for the nouns 'cooler', 'mixer' or 'icemaker', so Equipment Failure
     documents built on those words (for example vendor_notice_028.docx, 'the dough mixer
     stopped mid-batch') were only ever labelled correctly by the fallback guess, not on evidence.
@@ -336,7 +336,7 @@ v1: reported high confidence for documents where the category was only a fallbac
 
 ### Rationale, tied to specific corrected extractions
 
-Each row below is a real row from [`reports/corrections.csv`](../reports/corrections.csv)
+Each row below is a real row from [`reports/stub/corrections.csv`](../reports/stub/corrections.csv)
 (reviewer *Maria Delgado*, run `run-001`).
 
 All ten corrected documents are *truncated/vague* documents. Five of them still contain a weak
@@ -377,7 +377,7 @@ review queue.
 
 ### Measured performance (this build)
 
-`run-003`, same 60 documents and same provider (`reports/scorecard_run-003.md`):
+`run-003`, same 60 documents and same provider (`reports/stub/scorecard_run-003.md`):
 
 | field | v1 | v2 | delta |
 | --- | ---: | ---: | ---: |
