@@ -258,7 +258,7 @@ python -c "from opsreportagent.prompt_library import list_prompts; [print(p) for
 
 Measured effect: category accuracy **0.717 → 0.933**, incident_date **0.833 → 1.000**,
 dollar_impact **0.917 → 1.000**, macro **0.911 → 0.989**, review queue **10 → 5** documents
-([`reports/prompt_ab_run-002_vs_run-003.md`](../reports/prompt_ab_run-002_vs_run-003.md)).
+([`reports/stub/prompt_ab_run-002_vs_run-003.md`](../reports/stub/prompt_ab_run-002_vs_run-003.md)).
 
 ---
 

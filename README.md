@@ -71,7 +71,7 @@ a careful attacker can avoid it.
 uv venv --python 3.11 .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 cp .env.example .env
-opsreport schedule --weekly --run-id run-001   # synthetic documents, keyword stub, no key needed
+opsreport schedule --weekly --run-id run-001   # synthetic documents, keyword stub (not a model), no key needed
 ```
 
 To use a real model through vLLM, Ollama or OpenAI:
@@ -84,7 +84,7 @@ opsreport run --run-id real-001 --prompt-version v3
 opsreport review list --run-id real-001
 ```
 
-`scripts/evaluate_models.py` repeats the measurements. `docker compose up --build` starts the app with PostgreSQL. Cron
+`scripts/evaluate_models.py` repeats the measurements, and `scripts/report_from_results.py` builds a weekly report from its saved answers. `docker compose up --build` starts the app with PostgreSQL. Cron
 setup, the review steps and database queries are in [`docs/RUNBOOK.md`](docs/RUNBOOK.md).
 
 ## How it works
@@ -96,8 +96,13 @@ setup, the review steps and database queries are in [`docs/RUNBOOK.md`](docs/RUN
 4. `review fix` corrects a value, keeps the old one in an audit table and scores the run again.
 5. `report` writes the weekly summary with charts as Markdown and HTML.
 
-The reports in [`reports/`](reports/) come from the keyword stub. The 23 corrections in them are an example: they were entered from the
-labels under an invented reviewer name.
+Two weekly reports come from Qwen2.5 7B with prompt v3, built from the saved answers in [`results/`](results/): the
+[25 real documents](reports/Qwen-Qwen2.5-7B-Instruct/public/weekly_public-v3.md) and the
+[60 synthetic ones](reports/Qwen-Qwen2.5-7B-Instruct/synthetic/weekly_synthetic-v3.md). A template writes their opening summary from
+the totals. The real documents are from 2008 to 2026, so their report covers single weeks with gaps, not one working period.
+
+The reports in [`reports/stub/`](reports/stub/) come from the keyword stub. The 23 corrections in them are an example: they were entered
+from the labels under an invented reviewer name.
 
 ## Limitations
 

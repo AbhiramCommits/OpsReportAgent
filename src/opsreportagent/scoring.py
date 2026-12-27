@@ -1,4 +1,4 @@
-"""Extraction accuracy scoring against the hand-labelled gold set.
+"""Extraction accuracy scoring against the gold labels.
 
 Joins each extraction to its gold label by source filename and computes, per
 field, exact-match accuracy. Also produces a category confusion matrix and the
