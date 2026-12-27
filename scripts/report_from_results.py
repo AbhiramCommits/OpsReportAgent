@@ -16,7 +16,6 @@ import tempfile
 from pathlib import Path
 
 from evaluate_models import RESULTS, SETS
-
 from opsreportagent.config import load_settings
 from opsreportagent.db import Document, Extraction, get_database
 from opsreportagent.ingest import ingest_dir
