@@ -62,7 +62,7 @@ Return a JSON object with:
 - Returning prose or markdown fences instead of a bare JSON object.
 
 **Revision history:** v1 only. Never needed a second version — summaries are not scored against
-the gold set, and no reviewer correction in this build touched the `summary` field.
+the gold set, and no correction in my runs touched the `summary` field.
 
 ---
 
@@ -198,9 +198,10 @@ Document:
 - Returning a category outside the taxonomy enum.
 - Reporting high confidence for a vague document (should be below 0.75).
 
-### Measured performance (this build)
+### Measured performance (keyword stub, on my Mac)
 
-Against the 60-document gold set with the deterministic `stub` provider
+I ran the 60-document gold set with the `stub` provider, which matches keywords and is not a
+language model. The Qwen2.5 7B results are in the [README](../README.md)
 (`run-002`, `reports/stub/scorecard_run-002.md`):
 
 | field | accuracy |
@@ -375,9 +376,9 @@ vague documents). v2 fixes 15 of those 19 and still fails on the 4 vague documen
 no category signal whatsoever — which is the correct behaviour, and those rows remain in the
 review queue.
 
-### Measured performance (this build)
+### Measured performance (keyword stub, on my Mac)
 
-`run-003`, same 60 documents and same provider (`reports/stub/scorecard_run-003.md`):
+`run-003`, same 60 documents, still the keyword stub (`reports/stub/scorecard_run-003.md`):
 
 | field | v1 | v2 | delta |
 | --- | ---: | ---: | ---: |
